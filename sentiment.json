@@ -1,11 +1,11 @@
 {
-  "fsd_long": 58.0,
-  "fsd_short": 42.0,
-  "fsd_ts": 1797336799,
+  "fsd_long": 57.0,
+  "fsd_short": 43.0,
+  "fsd_ts": 1797400902,
   "mfx_long": 57.0,
   "mfx_short": 43.0,
-  "mfx_ts": 1797336799,
+  "mfx_ts": 1797400902,
   "symbol": "XAUUSD",
-  "updated": "2026-12-15T12:13:19Z",
-  "updated_ts": 1797336799
+  "updated": "2026-12-16T06:01:42Z",
+  "updated_ts": 1797400902
 }
